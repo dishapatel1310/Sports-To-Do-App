@@ -1,0 +1,48 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Sports To-Do App</title>
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <div class="overlay"></div>
+
+  <div class="todo-container">
+    <h1>
+      <i class="fa-solid fa-trophy"></i>
+      Sports To-Do
+    </h1>
+
+    <!-- Input Section -->
+    <div class="input-box">
+      <input type="text" id="taskInput" placeholder="Enter task..." />
+      <button id="addBtn">Add</button>
+    </div>
+
+    <!-- Date -->
+    <div class="date-box">
+      <input type="date" id="taskDate" />
+    </div>
+
+    <!-- Filter Buttons -->
+    <div class="filters">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="done">Done</button>
+      <button class="filter-btn" data-filter="pending">Pending</button>
+    </div>
+
+    <!-- Task List -->
+    <ul id="taskList"></ul>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
